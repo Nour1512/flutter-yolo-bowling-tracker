@@ -1,0 +1,7 @@
+<!-- Add these lines inside your <manifest> tag in android/app/src/main/AndroidManifest.xml -->
+
+<uses-permission android:name="android.permission.CAMERA"/>
+<uses-feature android:name="android.hardware.camera" android:required="true"/>
+
+<!-- Also add inside <application> tag: -->
+<meta-data android:name="flutterEmbedding" android:value="2" />
